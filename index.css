@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header {
+    background-color: #173B45;
+    color: white;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.navbar ul {
+    text-align: right;
+    display: inline;
+    list-style: none;
+    flex: 1;
+}
+
+.navbar li {
+    margin: 0px 20px;
+    display: inline-block;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;    
+}
+
+.navbar a:hover {
+    color: #FFA62B;
+    text-decoration: underline;
+}
+
+.home img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+
+.content1 {
+    text-align: center;
+    font-size: 30px;
+    position: absolute;
+    top: 80%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    color: whitesmoke;
+
+}
+
+.about {
+    background-color: #50727B;
+    text-align: center;
+   padding: 50px;
+}
+
+.about h1 {
+    text-align: center;
+    font-size: 70px;
+    color: #173B45;
+}
+
+.about p {
+    font-size: 30px;
+    color: #003C43;
+    padding: 40px;
+    font-style: italic;
+}
+
+.gallery {
+    background-color: #173B45;
+    text-align: center;
+    padding: 50px;
+    overflow: hidden;
+}
+
+.gallery h1 {
+    text-align: center;
+    font-size: 70px;
+    color: #F6F5F5;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: #F1FADA;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    font-size: 25px;
+    cursor: pointer;
+}
+.gallery-images {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 10px; 
+}
+
+.gallery-images img {
+    width: 100%;
+    height: auto;
+}
+    
+
+.contact {
+    background-color: #50727B;
+    text-align: center;
+    padding: 50px;
+}
+
+.contact h1 {
+    text-align: center;
+    font-size: 70px;
+    color: #173B45;
+}
+
+form {
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+input {
+    width: 30%;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+    border: 1px solid black;
+}
+
+footer {
+    background-color: #173B45;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    bottom: 0;
+}
+
+ .toggle-checkbox {
+    display: none;
+}
+
+/* Hamburger Menu Styles */
+ .hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger .bar {
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 4px 0;
+}
+
+/* Responsive Styles */
+@media screen and (max-width: 768px) {
+    .navbar ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #173B45;
+    }
+
+    /* Show menu when checkbox is checked */
+     .toggle-checkbox:checked + .hamburger + .navbar ul {
+        display: flex;
+    }
+
+    .navbar ul li {
+        margin: 20px 0;
+        text-align: center;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+ } 
